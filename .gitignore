@@ -1,0 +1,10 @@
+.env
+.env.txt
+student_config.json
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+day*_quest*.json
+progress/*.json
+submissions/**/*.json

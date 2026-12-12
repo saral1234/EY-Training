@@ -1,0 +1,12 @@
+openai>=1.99
+python-dotenv>=1.0
+pydantic>=2.6
+numpy>=1.26
+tiktoken>=0.7
+langchain>=1.0
+langchain-openai>=1.0
+chromadb>=1.0
+qdrant-client>=1.12
+streamlit>=1.40
+pandas
+langgraph>=1.0
